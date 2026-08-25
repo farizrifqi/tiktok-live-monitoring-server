@@ -1,3 +1,5 @@
+
+
 # TikTok Live Monitoring (Server)
 
 This is the server for **[Tiktok Live Monitoring (WebUI)](https://github.com/farizrifqi/tiktok-live-monitoring-webui)**, a project designed to interact with TikTok Livestreams.
@@ -76,7 +78,7 @@ The server emits the following events to the client:
 
 ## Configuration
 
-The server is configured to run on port `2608` by default. You can change this by modifying the `PORT` variable in `index.js`.
+The server is configured to run on port `2608` by default. You can change this by modifying the `PORT` variable in `server.js`.
 
 ## Environment Variables
 
